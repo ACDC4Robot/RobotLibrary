@@ -1,0 +1,358 @@
+{
+  "model": "Franka Robotics FR3",
+  "source_model": "franka_fr3/fr3",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "fr3_simplified.f3d",
+  "archive_sha256": "40137fdc670ea4e7dca3d526269ef7ab0520d86f67669122420eddd53dbf7ffc",
+  "license": "Apache-2.0 + BSD-3-Clause notices",
+  "links": 8,
+  "moving_joints": 7,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 1,
+  "reduced_meshes": 2,
+  "geometry_fallbacks": [
+    {
+      "link": "fr3_link0",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 0,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9333,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 1,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 860,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 2,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 7197,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 3,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 14600,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 4,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1772,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 5,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_5",
+          "used_compiled_collision_hull": false,
+          "source_faces": 19119,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 6,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_6",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9923,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "fr3_link5",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 18,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 8619,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 19,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 856,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 20,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 16426,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "fr3_link6",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 22,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 4,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 23,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 108,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 24,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 16270,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 25,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 146,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 26,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 10,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 27,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_5",
+          "used_compiled_collision_hull": false,
+          "source_faces": 2459,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 28,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_6",
+          "used_compiled_collision_hull": false,
+          "source_faces": 25296,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 29,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_7",
+          "used_compiled_collision_hull": false,
+          "source_faces": 120,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "fr3_link7",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 31,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link7_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 6089,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 32,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link7_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 6879,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 33,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link7_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 16381,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 34,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link7_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 8380,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    }
+  ],
+  "mesh_reconstructions": [
+    {
+      "link": "fr3_link3",
+      "file": "meshes/reference-pose/fr3_link3_1.stl",
+      "source_geoms": [
+        {
+          "id": 12,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 6666
+        },
+        {
+          "id": 13,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 14768
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 0,
+      "boundary_loops_closed": 0,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0010614956006856414,
+        "max_bounds_error_m": 0.0003236637565981679,
+        "tolerance_m": 0.0031024961663862725,
+        "relative_solid_volume_error": 0.005372951282828849
+      },
+      "reduction_aggressiveness": 3,
+      "facets_before_reduction": 21434,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0010614956006856414,
+        "max_bounds_error_m": 0.0003236637565981679,
+        "tolerance_m": 0.0031024961663862725,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0017531395782535803,
+      "bounds_m": [
+        [
+          -0.054700147733120964,
+          -0.05470015073710714,
+          -0.12100229001572109
+        ],
+        [
+          0.1376060712844982,
+          0.11103960504238747,
+          0.0571616611252525
+        ]
+      ]
+    },
+    {
+      "link": "fr3_link4",
+      "file": "meshes/reference-pose/fr3_link4_1.stl",
+      "source_geoms": [
+        {
+          "id": 15,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 6666
+        },
+        {
+          "id": 16,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 14776
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 0,
+      "boundary_loops_closed": 0,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0010864594154704331,
+        "max_bounds_error_m": 0.00032409326361430846,
+        "tolerance_m": 0.0031024962106138637,
+        "relative_solid_volume_error": 0.005319988229040592
+      },
+      "reduction_aggressiveness": 3,
+      "facets_before_reduction": 21442,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0010864594154704331,
+        "max_bounds_error_m": 0.00032409326361430846,
+        "tolerance_m": 0.0031024962106138637,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0017532325219258183,
+      "bounds_m": [
+        [
+          -0.13720029296562114,
+          -0.055212094028668585,
+          -0.05470014976349929
+        ],
+        [
+          0.05510596381854147,
+          0.12295229140117259,
+          0.11103960328671722
+        ]
+      ]
+    }
+  ],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {
+    "fr3_joint4": -1.59695,
+    "fr3_joint6": 2.5307
+  },
+  "test_poses": 10,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 3.6999999999842714e-05
+}

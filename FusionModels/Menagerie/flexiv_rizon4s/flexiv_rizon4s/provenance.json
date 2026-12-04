@@ -1,0 +1,304 @@
+{
+  "model": "Flexiv Robotics Rizon4S",
+  "source_model": "flexiv_rizon4s/flexiv_rizon4s",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "flexiv_rizon4s_simplified.f3d",
+  "archive_sha256": "ada9e10973522f51e7cca7be7f446b36303433537f4e5698ee4722e5eacab4d2",
+  "license": "Apache-2.0",
+  "links": 8,
+  "moving_joints": 7,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 0,
+  "reduced_meshes": 0,
+  "geometry_fallbacks": [
+    {
+      "link": "base",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 0,
+          "name": "convex_mesh",
+          "geometry_type": "mesh",
+          "mesh_asset": "link0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 6018,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "link1",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 1,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 3318,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    },
+    {
+      "link": "link2",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 3,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1346,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 4,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 3393,
+          "reason": "retained visual subset did not cover the original body"
+        }
+      ],
+      "omitted_collision_geoms": [],
+      "rejected_visual_coverage": {
+        "retained_bounds_m": [
+          [
+            -0.060758899596819745,
+            0.06249989897462885,
+            -0.060758903228309014
+          ],
+          [
+            0.060758901658968655,
+            0.08913949923388505,
+            0.09499990562769245
+          ]
+        ],
+        "retained_span_m": [
+          0.1215178012557884,
+          0.0266396002592562,
+          0.15575880885600146
+        ],
+        "source_bounds_m": [
+          [
+            -0.06150120137200835,
+            -0.015029199506278124,
+            -0.06150120436769915
+          ],
+          [
+            0.06150119990476929,
+            0.08913949923388505,
+            0.2000000103513422
+          ]
+        ],
+        "source_span_m": [
+          0.12300240127677764,
+          0.10416869874016317,
+          0.26150121471904136
+        ],
+        "min_span_ratio": 0.2557351736312423,
+        "projected_aabb_intersection_ratio": 0.15048585645950568,
+        "center_shift_as_source_diagonal_ratio": 0.2114753669752882,
+        "verified": false,
+        "reason": "retained/source minimum body-axis span 25.6%; projected bounds intersection 15.0%; center shift 21.1% of the source diagonal"
+      }
+    },
+    {
+      "link": "link3",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 5,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1430,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 6,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 3458,
+          "reason": "retained visual subset did not cover the original body"
+        }
+      ],
+      "omitted_collision_geoms": [],
+      "rejected_visual_coverage": {
+        "retained_bounds_m": [
+          [
+            -0.06942999974676915,
+            0.02948999916294942,
+            0.10997000416972968
+          ],
+          [
+            0.032140001427307476,
+            0.05750000193213746,
+            0.23943999485352896
+          ]
+        ],
+        "retained_span_m": [
+          0.10157000117407664,
+          0.02801000276918804,
+          0.12946999068379927
+        ],
+        "source_bounds_m": [
+          [
+            -0.06989999749043196,
+            -0.04998999903609371,
+            -3.8136180602332814e-09
+          ],
+          [
+            0.049989998444255654,
+            0.05750000193213746,
+            0.23989999902828166
+          ]
+        ],
+        "source_span_m": [
+          0.11988999593468762,
+          0.10749000096823116,
+          0.23990000284189972
+        ],
+        "min_span_ratio": 0.26058240317130926,
+        "projected_aabb_intersection_ratio": 0.11914243191614217,
+        "center_shift_as_source_diagonal_ratio": 0.23608645636434236,
+        "verified": false,
+        "reason": "retained/source minimum body-axis span 26.1%; projected bounds intersection 11.9%; center shift 23.6% of the source diagonal"
+      }
+    },
+    {
+      "link": "link4",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 7,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 3454,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    },
+    {
+      "link": "link5",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 9,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1375,
+          "reason": "sampled mesh deviation 0.00365168 m exceeds 0.00278564 m"
+        },
+        {
+          "id": 10,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 3359,
+          "reason": "retained visual subset did not cover the original body"
+        }
+      ],
+      "omitted_collision_geoms": [],
+      "rejected_visual_coverage": {
+        "retained_bounds_m": [
+          [
+            -0.04937999944830537,
+            -0.055000000160383374,
+            0.11000000074601801
+          ],
+          [
+            0.04938000163184393,
+            -0.029489999172360275,
+            0.23938000029303264
+          ]
+        ],
+        "retained_span_m": [
+          0.0987600010801493,
+          0.0255100009880231,
+          0.12937999954701462
+        ],
+        "source_bounds_m": [
+          [
+            -0.05000000111606918,
+            -0.05500000016038338,
+            -3.6694265820313987e-09
+          ],
+          [
+            0.050000001162984566,
+            0.05000000156287827,
+            0.23999998909878498
+          ]
+        ],
+        "source_span_m": [
+          0.10000000227905374,
+          0.10500000172326165,
+          0.23999999276821155
+        ],
+        "min_span_ratio": 0.24295238637478636,
+        "projected_aabb_intersection_ratio": 0.12934753657930953,
+        "center_shift_as_source_diagonal_ratio": 0.24110667376860653,
+        "verified": false,
+        "reason": "retained/source minimum body-axis span 24.3%; projected bounds intersection 12.9%; center shift 24.1% of the source diagonal"
+      }
+    },
+    {
+      "link": "link6",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 11,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 2297,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    },
+    {
+      "link": "link7",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 13,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link7",
+          "used_compiled_collision_hull": false,
+          "source_faces": 6085,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    }
+  ],
+  "mesh_reconstructions": [],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {
+    "joint6": 1.5707999999999998
+  },
+  "test_poses": 10,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 3.100000000011427e-05,
+  "rotated_body_frames": [
+    "link2",
+    "link4",
+    "link6"
+  ]
+}
