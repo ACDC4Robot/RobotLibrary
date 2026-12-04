@@ -1,0 +1,49 @@
+{
+  "model": "Kinova Gen3",
+  "source_model": "kinova_gen3/gen3",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "gen3_simplified.f3d",
+  "archive_sha256": "b5a6bcde5337e582836798b08943121eb94b5d74f90ed28dff6d92e095bf14e9",
+  "license": "BSD-3-Clause",
+  "links": 8,
+  "moving_joints": 7,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 0,
+  "reduced_meshes": 5,
+  "geometry_fallbacks": [
+    {
+      "link": "base_link",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 0,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "base_link",
+          "used_compiled_collision_hull": false,
+          "source_faces": 3675,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "bracelet_link",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 14,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "bracelet_with_vision_link",
+          "used_compiled_collision_hull": false,
+          "source_faces": 23280,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    }
+  ],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {}
+}
