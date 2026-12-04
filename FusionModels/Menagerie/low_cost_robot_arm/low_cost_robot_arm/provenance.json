@@ -1,0 +1,255 @@
+{
+  "model": "Low-Cost Robot Arm",
+  "source_model": "low_cost_robot_arm/low_cost_robot_arm",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "low_cost_robot_arm_simplified.f3d",
+  "archive_sha256": "2e13d398f5af1aab7c3fc4477a0ad42a7f962429d1d96725cc2ff6dafd0e59d9",
+  "license": "Apache-2.0",
+  "links": 7,
+  "moving_joints": 6,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 0,
+  "reduced_meshes": 0,
+  "geometry_fallbacks": [
+    {
+      "link": "base_link",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 1,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "base_link_motor",
+          "used_compiled_collision_hull": false,
+          "source_faces": 10272,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 0,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "base_link",
+          "used_compiled_collision_hull": false,
+          "source_faces": 836,
+          "reason": "retained visual subset did not cover the original body"
+        }
+      ],
+      "omitted_collision_geoms": [],
+      "rejected_visual_coverage": {
+        "retained_bounds_m": [
+          [
+            -7.2607476073183186e-09,
+            -0.06750000608498631,
+            1.4891633069898103e-09
+          ],
+          [
+            0.07999999906430366,
+            0.09100000167519083,
+            0.008999997967584652
+          ]
+        ],
+        "retained_span_m": [
+          0.08000000632505128,
+          0.15850000776017714,
+          0.008999996478421346
+        ],
+        "source_bounds_m": [
+          [
+            -7.2607476073183186e-09,
+            -0.06750000608498631,
+            1.4891633069898103e-09
+          ],
+          [
+            0.07999999906430366,
+            0.09100000167519083,
+            0.040900000333062195
+          ]
+        ],
+        "source_span_m": [
+          0.08000000632505128,
+          0.15850000776017714,
+          0.04089999884389889
+        ],
+        "min_span_ratio": 0.2200488198733504,
+        "projected_aabb_intersection_ratio": 0.2200488198733504,
+        "center_shift_as_source_diagonal_ratio": 0.08754351264838313,
+        "verified": false,
+        "reason": "retained/source minimum body-axis span 22.0%; projected bounds intersection 22.0%; center shift 8.8% of the source diagonal"
+      }
+    },
+    {
+      "link": "shoulder_rotation",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 4,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "shoulder_rotation_motor",
+          "used_compiled_collision_hull": false,
+          "source_faces": 13765,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 3,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "shoulder_rotation",
+          "used_compiled_collision_hull": false,
+          "source_faces": 832,
+          "reason": "retained visual subset did not cover the original body"
+        }
+      ],
+      "omitted_collision_geoms": [],
+      "rejected_visual_coverage": {
+        "retained_bounds_m": [
+          [
+            -0.014250005287727328,
+            -0.020000002307762527,
+            -0.001900001510378481
+          ],
+          [
+            0.038250003213207026,
+            0.020000002193545738,
+            0.009000000753291292
+          ]
+        ],
+        "retained_span_m": [
+          0.05250000850093435,
+          0.040000004501308264,
+          0.010900002263669772
+        ],
+        "source_bounds_m": [
+          [
+            -0.014250005287727328,
+            -0.020900001814718606,
+            -0.0019000015103784844
+          ],
+          [
+            0.03825000321320702,
+            0.020000002290036126,
+            0.029650001312754894
+          ]
+        ],
+        "source_span_m": [
+          0.05250000850093435,
+          0.040900004104754736,
+          0.031550002823133375
+        ],
+        "min_span_ratio": 0.3454834005807941,
+        "projected_aabb_intersection_ratio": 0.3378810804753077,
+        "center_shift_as_source_diagonal_ratio": 0.1403213469576565,
+        "verified": false,
+        "reason": "retained/source minimum body-axis span 34.5%; projected bounds intersection 33.8%; center shift 14.0% of the source diagonal"
+      }
+    },
+    {
+      "link": "shoulder_to_elbow",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 7,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "shoulder_to_elbow_motor",
+          "used_compiled_collision_hull": false,
+          "source_faces": 14046,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    },
+    {
+      "link": "elbow_to_wrist_extension",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 10,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "elbow_to_wrist_extension_motor",
+          "used_compiled_collision_hull": false,
+          "source_faces": 14062,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    },
+    {
+      "link": "elbow_to_wrist",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 13,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "elbow_to_wrist_motor",
+          "used_compiled_collision_hull": false,
+          "source_faces": 10328,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    },
+    {
+      "link": "gripper_static_finger",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 16,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "gripper_static_finger_motor",
+          "used_compiled_collision_hull": false,
+          "source_faces": 14176,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    }
+  ],
+  "mesh_reconstructions": [
+    {
+      "link": "shoulder_rotation",
+      "file": "meshes/shoulder_rotation_1.stl",
+      "source_geoms": [
+        {
+          "id": 5,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "shoulder_rotation_collision",
+          "used_compiled_collision_hull": true,
+          "source_faces": 817,
+          "geometry_role": "original_collision_geom"
+        }
+      ],
+      "small_hole_faces_added": 1,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 7.199126213310682e-05,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0007463096383318106,
+        "relative_solid_volume_error": null
+      },
+      "faces": 818,
+      "volume_m3": 6.396961253453817e-05,
+      "bounds_m": [
+        [
+          -0.014538750622923438,
+          -0.021188749853472612,
+          -0.0021887520923530857
+        ],
+        [
+          0.03853875069810121,
+          0.02028875088497161,
+          0.02993875245870977
+        ]
+      ]
+    }
+  ],
+  "reversed_joint_coordinates": [
+    "base_rotation",
+    "elbow",
+    "gripper"
+  ],
+  "shifted_source_joint_zeros": {},
+  "test_poses": 9,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 0.0008599999999998609
+}
