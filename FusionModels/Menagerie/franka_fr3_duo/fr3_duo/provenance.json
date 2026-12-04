@@ -1,0 +1,1139 @@
+{
+  "model": "Franka Robotics FR3 Duo",
+  "source_model": "franka_fr3_duo/fr3_duo",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "fr3_duo_simplified.f3d",
+  "archive_sha256": "55f6dabf167ef5dc2136377ad54e40aae2dc82a1b0dc15dac09a2b313b2fe1e4",
+  "license": "Apache-2.0 + BSD-3-Clause notices",
+  "links": 18,
+  "moving_joints": 14,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 2,
+  "reduced_meshes": 11,
+  "geometry_fallbacks": [
+    {
+      "link": "base",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 0,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "fr3_duo_mount",
+          "used_compiled_collision_hull": false,
+          "source_faces": 222316,
+          "reason": "222326 facets cannot be reduced to the Fusion budget with validated fidelity"
+        }
+      ]
+    },
+    {
+      "link": "head_link",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 4,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "franka_head",
+          "used_compiled_collision_hull": false,
+          "source_faces": 140287,
+          "reason": "140290 facets cannot be reduced to the Fusion budget with validated fidelity"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "left_fr3v2_link0",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 7,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 26836,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 8,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 7885,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 9,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9901,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 10,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5423,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 11,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_5",
+          "used_compiled_collision_hull": false,
+          "source_faces": 138,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 6,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 22580,
+          "reason": "retained visual subset did not cover the original body"
+        }
+      ],
+      "omitted_collision_geoms": [],
+      "rejected_visual_coverage": {
+        "retained_bounds_m": [
+          [
+            -0.07969123571126063,
+            -0.03891391331567674,
+            0.1147399637734771
+          ],
+          [
+            -0.05957299800422956,
+            0.04356675586239373,
+            0.1350621410075114
+          ]
+        ],
+        "retained_span_m": [
+          0.02011823770703107,
+          0.08248066917807048,
+          0.020322177234034303
+        ],
+        "source_bounds_m": [
+          [
+            -0.1540719999732013,
+            -0.09456200329992673,
+            -4.5311667265512945e-09
+          ],
+          [
+            0.07199700223164174,
+            0.09456200203906721,
+            0.14000000477506597
+          ]
+        ],
+        "source_span_m": [
+          0.22606900220484305,
+          0.18912400533899393,
+          0.1400000093062327
+        ],
+        "min_span_ratio": 0.08899158005219027,
+        "projected_aabb_intersection_ratio": 0.0056337374896331905,
+        "center_shift_as_source_diagonal_ratio": 0.18983778164880155,
+        "verified": false,
+        "reason": "retained/source minimum body-axis span 8.9%; projected bounds intersection 0.6%; center shift 19.0% of the source diagonal"
+      }
+    },
+    {
+      "link": "left_fr3v2_link6",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 40,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 238,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 41,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 60,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 42,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1676,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 43,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 124,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 44,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 45,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_5",
+          "used_compiled_collision_hull": false,
+          "source_faces": 22,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 46,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_6",
+          "used_compiled_collision_hull": false,
+          "source_faces": 2469,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 47,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_7",
+          "used_compiled_collision_hull": false,
+          "source_faces": 12501,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 48,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_8",
+          "used_compiled_collision_hull": false,
+          "source_faces": 133,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 49,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_9",
+          "used_compiled_collision_hull": false,
+          "source_faces": 60216,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "right_fr3v2_link0",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 59,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 26836,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 60,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 7885,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 61,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9901,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 62,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5423,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 63,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_5",
+          "used_compiled_collision_hull": false,
+          "source_faces": 138,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 58,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link0_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 22580,
+          "reason": "retained visual subset did not cover the original body"
+        }
+      ],
+      "omitted_collision_geoms": [],
+      "rejected_visual_coverage": {
+        "retained_bounds_m": [
+          [
+            -0.07969123571126073,
+            -0.0389139133156767,
+            0.11473996377347702
+          ],
+          [
+            -0.05957299800422958,
+            0.04356675586239376,
+            0.13506214100751138
+          ]
+        ],
+        "retained_span_m": [
+          0.020118237707031153,
+          0.08248066917807045,
+          0.020322177234034358
+        ],
+        "source_bounds_m": [
+          [
+            -0.1540719999732013,
+            -0.09456200329992673,
+            -4.5311667196124006e-09
+          ],
+          [
+            0.07199700223164174,
+            0.09456200203906723,
+            0.140000004775066
+          ]
+        ],
+        "source_span_m": [
+          0.22606900220484305,
+          0.18912400533899396,
+          0.14000000930623271
+        ],
+        "min_span_ratio": 0.08899158005219064,
+        "projected_aabb_intersection_ratio": 0.005633737489633227,
+        "center_shift_as_source_diagonal_ratio": 0.18983778164880144,
+        "verified": false,
+        "reason": "retained/source minimum body-axis span 8.9%; projected bounds intersection 0.6%; center shift 19.0% of the source diagonal"
+      }
+    },
+    {
+      "link": "right_fr3v2_link6",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 92,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 238,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 93,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 60,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 94,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1676,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 95,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 124,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 96,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 97,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_5",
+          "used_compiled_collision_hull": false,
+          "source_faces": 22,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 98,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_6",
+          "used_compiled_collision_hull": false,
+          "source_faces": 2469,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 99,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_7",
+          "used_compiled_collision_hull": false,
+          "source_faces": 12501,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 100,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_8",
+          "used_compiled_collision_hull": false,
+          "source_faces": 133,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        },
+        {
+          "id": 101,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link6_9",
+          "used_compiled_collision_hull": false,
+          "source_faces": 60216,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    }
+  ],
+  "mesh_reconstructions": [
+    {
+      "link": "left_fr3v2_link1",
+      "file": "meshes/reference-pose/left_fr3v2_link1_1.stl",
+      "source_geoms": [
+        {
+          "id": 14,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 37
+        },
+        {
+          "id": 15,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 54
+        },
+        {
+          "id": 16,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 124
+        },
+        {
+          "id": 17,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9277
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 0,
+      "boundary_loops_closed": 0,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 3.681504472694408e-05,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0032761868678960154,
+        "relative_solid_volume_error": null
+      },
+      "faces": 9492,
+      "volume_m3": 0.0024057850147131826,
+      "bounds_m": [
+        [
+          -0.055000001469137645,
+          -0.1299999961275241,
+          -0.1920000077878827
+        ],
+        [
+          0.05500000141039184,
+          0.0550000022222291,
+          0.05500000012879293
+        ]
+      ]
+    },
+    {
+      "link": "left_fr3v2_link2",
+      "file": "meshes/reference-pose/left_fr3v2_link2_1.stl",
+      "source_geoms": [
+        {
+          "id": 19,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 71
+        },
+        {
+          "id": 20,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 54
+        },
+        {
+          "id": 21,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 205
+        },
+        {
+          "id": 22,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9781
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 1,
+      "boundary_loops_closed": 1,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0005500574309452016,
+        "max_bounds_error_m": 0.00023886050526574637,
+        "tolerance_m": 0.0032761868280465284,
+        "relative_solid_volume_error": 0.0003434702940658924
+      },
+      "reduction_aggressiveness": 7,
+      "facets_before_reduction": 10112,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0005500574309452016,
+        "max_bounds_error_m": 0.00023886050526574637,
+        "tolerance_m": 0.0032761868280465284,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0024049642196742084,
+      "bounds_m": [
+        [
+          -0.05500247193570658,
+          -0.1920005671690987,
+          -0.05523886379782889
+        ],
+        [
+          0.05501518246543106,
+          0.055123747242758384,
+          0.13001513787491037
+        ]
+      ]
+    },
+    {
+      "link": "left_fr3v2_link3",
+      "file": "meshes/reference-pose/left_fr3v2_link3_1.stl",
+      "source_geoms": [
+        {
+          "id": 24,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 85
+        },
+        {
+          "id": 25,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 91
+        },
+        {
+          "id": 26,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 126
+        },
+        {
+          "id": 27,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9556
+        }
+      ],
+      "small_hole_faces_added": 14,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0006236029535703414,
+        "max_bounds_error_m": 3.98740195500652e-05,
+        "tolerance_m": 0.0031136525174039016,
+        "relative_solid_volume_error": 0.0009786210634113986
+      },
+      "reduction_aggressiveness": 7,
+      "facets_before_reduction": 9872,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0006236029535703414,
+        "max_bounds_error_m": 3.98740195500652e-05,
+        "tolerance_m": 0.0031136525174039016,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0018562095049056068,
+      "bounds_m": [
+        [
+          -0.054999997511479624,
+          -0.05503987439690599,
+          -0.12300002766645364
+        ],
+        [
+          0.13750299437619606,
+          0.11301247577795573,
+          0.05495652179261474
+        ]
+      ]
+    },
+    {
+      "link": "left_fr3v2_link4",
+      "file": "meshes/reference-pose/left_fr3v2_link4_1.stl",
+      "source_geoms": [
+        {
+          "id": 29,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 150
+        },
+        {
+          "id": 30,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 89
+        },
+        {
+          "id": 31,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 196
+        },
+        {
+          "id": 32,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9949
+        }
+      ],
+      "small_hole_faces_added": 6,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0008042324301745697,
+        "max_bounds_error_m": 0.000179172438582266,
+        "tolerance_m": 0.003113646777392281,
+        "relative_solid_volume_error": 0.0009750920128600123
+      },
+      "reduction_aggressiveness": 7,
+      "facets_before_reduction": 10390,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0008042324301745697,
+        "max_bounds_error_m": 0.000179172438582266,
+        "tolerance_m": 0.003113646777392281,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.001856203472497101,
+      "bounds_m": [
+        [
+          -0.1375029970591799,
+          -0.05522717085461114,
+          -0.05503987606366763
+        ],
+        [
+          0.054999999126836834,
+          0.12290299986735834,
+          0.11306361499152105
+        ]
+      ]
+    },
+    {
+      "link": "left_fr3v2_link5",
+      "file": "meshes/reference-pose/left_fr3v2_link5_1.stl",
+      "source_geoms": [
+        {
+          "id": 34,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 79
+        },
+        {
+          "id": 35,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 68
+        },
+        {
+          "id": 36,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 128
+        },
+        {
+          "id": 37,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 11075
+        },
+        {
+          "id": 38,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 818
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 0,
+      "boundary_loops_closed": 0,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00010264568529077255,
+        "max_bounds_error_m": 8.776691327122554e-06,
+        "tolerance_m": 0.0037558314011134374,
+        "relative_solid_volume_error": 6.578363376718606e-05
+      },
+      "reduction_aggressiveness": 3,
+      "facets_before_reduction": 12168,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00010264568529077255,
+        "max_bounds_error_m": 8.776691327122554e-06,
+        "tolerance_m": 0.0037558314011134374,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.001827015174712382,
+      "bounds_m": [
+        [
+          -0.05499552466041188,
+          -0.05499999878158448,
+          -0.2600970045461846
+        ],
+        [
+          0.055000276292658454,
+          0.1298337721635254,
+          0.04780300616931805
+        ]
+      ]
+    },
+    {
+      "link": "right_fr3v2_link1",
+      "file": "meshes/reference-pose/right_fr3v2_link1_1.stl",
+      "source_geoms": [
+        {
+          "id": 66,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 37
+        },
+        {
+          "id": 67,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 54
+        },
+        {
+          "id": 68,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 124
+        },
+        {
+          "id": 69,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link1_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9277
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 0,
+      "boundary_loops_closed": 0,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 3.681504472694408e-05,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.003276186867896015,
+        "relative_solid_volume_error": null
+      },
+      "faces": 9492,
+      "volume_m3": 0.002405785014713182,
+      "bounds_m": [
+        [
+          -0.05500000146913761,
+          -0.12999999612752408,
+          -0.1920000077878827
+        ],
+        [
+          0.05500000141039183,
+          0.05500000222222914,
+          0.05500000012879289
+        ]
+      ]
+    },
+    {
+      "link": "right_fr3v2_link2",
+      "file": "meshes/reference-pose/right_fr3v2_link2_1.stl",
+      "source_geoms": [
+        {
+          "id": 71,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 71
+        },
+        {
+          "id": 72,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 54
+        },
+        {
+          "id": 73,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 205
+        },
+        {
+          "id": 74,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link2_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9781
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 1,
+      "boundary_loops_closed": 1,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0005500574309457284,
+        "max_bounds_error_m": 0.00023886050526579494,
+        "tolerance_m": 0.0032761868280465297,
+        "relative_solid_volume_error": 0.00034347029051989093
+      },
+      "reduction_aggressiveness": 7,
+      "facets_before_reduction": 10112,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0005500574309457284,
+        "max_bounds_error_m": 0.00023886050526579494,
+        "tolerance_m": 0.0032761868280465297,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0024049642196827406,
+      "bounds_m": [
+        [
+          -0.05500247193570652,
+          -0.19200056716909866,
+          -0.055238863797828976
+        ],
+        [
+          0.05501518246543111,
+          0.05512374724275839,
+          0.13001513787491045
+        ]
+      ]
+    },
+    {
+      "link": "right_fr3v2_link3",
+      "file": "meshes/reference-pose/right_fr3v2_link3_1.stl",
+      "source_geoms": [
+        {
+          "id": 76,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 85
+        },
+        {
+          "id": 77,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 91
+        },
+        {
+          "id": 78,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 126
+        },
+        {
+          "id": 79,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link3_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9556
+        }
+      ],
+      "small_hole_faces_added": 14,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0006236029535643127,
+        "max_bounds_error_m": 3.987401955000969e-05,
+        "tolerance_m": 0.0031136525174039016,
+        "relative_solid_volume_error": 0.0009786208428198215
+      },
+      "reduction_aggressiveness": 7,
+      "facets_before_reduction": 9872,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0006236029535643127,
+        "max_bounds_error_m": 3.987401955000969e-05,
+        "tolerance_m": 0.0031136525174039016,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.001856209505315473,
+      "bounds_m": [
+        [
+          -0.05499999751147961,
+          -0.055039874396906024,
+          -0.1230000276664527
+        ],
+        [
+          0.1375029943761961,
+          0.11301247577795563,
+          0.05495652179261238
+        ]
+      ]
+    },
+    {
+      "link": "right_fr3v2_link4",
+      "file": "meshes/reference-pose/right_fr3v2_link4_1.stl",
+      "source_geoms": [
+        {
+          "id": 81,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 150
+        },
+        {
+          "id": 82,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 89
+        },
+        {
+          "id": 83,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 196
+        },
+        {
+          "id": 84,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link4_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 9949
+        }
+      ],
+      "small_hole_faces_added": 6,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0008042324301776337,
+        "max_bounds_error_m": 0.00017917243858228682,
+        "tolerance_m": 0.0031136467773922832,
+        "relative_solid_volume_error": 0.0009750910958353148
+      },
+      "reduction_aggressiveness": 7,
+      "facets_before_reduction": 10390,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0008042324301776337,
+        "max_bounds_error_m": 0.00017917243858228682,
+        "tolerance_m": 0.0031136467773922832,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0018562034742009494,
+      "bounds_m": [
+        [
+          -0.13750299705917993,
+          -0.05522717085461114,
+          -0.055039876063667725
+        ],
+        [
+          0.054999999126836924,
+          0.12290299986735842,
+          0.11306361499152119
+        ]
+      ]
+    },
+    {
+      "link": "right_fr3v2_link5",
+      "file": "meshes/reference-pose/right_fr3v2_link5_1.stl",
+      "source_geoms": [
+        {
+          "id": 86,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 79
+        },
+        {
+          "id": 87,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 68
+        },
+        {
+          "id": 88,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_2",
+          "used_compiled_collision_hull": false,
+          "source_faces": 128
+        },
+        {
+          "id": 89,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_3",
+          "used_compiled_collision_hull": false,
+          "source_faces": 11075
+        },
+        {
+          "id": 90,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link5_4",
+          "used_compiled_collision_hull": false,
+          "source_faces": 818
+        }
+      ],
+      "weld_grid_m": 1e-07,
+      "small_hole_faces_added": 0,
+      "boundary_loops_closed": 0,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0001026456852958674,
+        "max_bounds_error_m": 8.776691327094799e-06,
+        "tolerance_m": 0.0037558314011134374,
+        "relative_solid_volume_error": 6.578361434140779e-05
+      },
+      "reduction_aggressiveness": 3,
+      "facets_before_reduction": 12168,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0001026456852958674,
+        "max_bounds_error_m": 8.776691327094799e-06,
+        "tolerance_m": 0.0037558314011134374,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0018270151747478763,
+      "bounds_m": [
+        [
+          -0.0549955246604119,
+          -0.05499999878158449,
+          -0.2600970045461847
+        ],
+        [
+          0.055000276292658475,
+          0.12983377216352532,
+          0.04780300616931812
+        ]
+      ]
+    }
+  ],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {
+    "left_fr3v2_joint4": -1.5969785,
+    "left_fr3v2_joint6": 2.5307264999999997,
+    "right_fr3v2_joint4": -1.5969785,
+    "right_fr3v2_joint6": 2.5307264999999997
+  },
+  "test_poses": 17,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 5.999999999950489e-06
+}

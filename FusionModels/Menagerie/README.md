@@ -8,7 +8,9 @@ Simplified Autodesk Fusion assemblies derived from [MuJoCo Menagerie](https://gi
 | [Flexiv Robotics Rizon4](flexiv_rizon4/flexiv_rizon4) | [Fusion archive](flexiv_rizon4/flexiv_rizon4/flexiv_rizon4_simplified.f3d) | Apache-2.0 + BSD-3-Clause notices |
 | [Flexiv Robotics Rizon4S](flexiv_rizon4s/flexiv_rizon4s) | [Fusion archive](flexiv_rizon4s/flexiv_rizon4s/flexiv_rizon4s_simplified.f3d) | Apache-2.0 |
 | [Franka Robotics FR3](franka_fr3/fr3) | [Fusion archive](franka_fr3/fr3/fr3_simplified.f3d) | Apache-2.0 + BSD-3-Clause notices |
+| [Franka Robotics FR3 Duo](franka_fr3_duo/fr3_duo) | [Fusion archive](franka_fr3_duo/fr3_duo/fr3_duo_simplified.f3d) | Apache-2.0 + BSD-3-Clause notices |
 | [Franka Robotics FR3 v2](franka_fr3_v2/fr3v2) | [Fusion archive](franka_fr3_v2/fr3v2/fr3v2_simplified.f3d) | Apache-2.0 + BSD-3-Clause notices |
+| [Google Robot](google_robot/robot) | [Fusion archive](google_robot/robot/robot_simplified.f3d) | Apache-2.0 |
 | [Kinova Gen3](kinova_gen3/gen3) | [Fusion archive](kinova_gen3/gen3/gen3_simplified.f3d) | BSD-3-Clause |
 | [KUKA LBR iiwa 14](kuka_iiwa_14/iiwa14) | [Fusion archive](kuka_iiwa_14/iiwa14/iiwa14_simplified.f3d) | BSD-3-Clause |
 | [Leap Hand](leap_hand/left_hand) | [Fusion archive](leap_hand/left_hand/left_hand_simplified.f3d) | MIT |

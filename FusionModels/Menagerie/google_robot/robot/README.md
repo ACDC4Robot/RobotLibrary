@@ -1,0 +1,9 @@
+# Google Robot (Simplified Fusion Model)
+
+[robot_simplified.f3d](robot_simplified.f3d) is a simplified Fusion reconstruction derived from the [official Menagerie MJCF](https://github.com/google-deepmind/mujoco_menagerie/blob/526cc497b73413ecd990200b926be9357c6e6b26/google_robot/robot.xml) at revision `526cc497b734`. See the [upstream source and attribution](https://github.com/google-deepmind/mujoco_menagerie/blob/526cc497b73413ecd990200b926be9357c6e6b26/google_robot/README.md). The bundled [LICENSE](LICENSE) preserves the upstream license and copyright notice.
+
+The Fusion archive uses faceted solids reconstructed from the model geometry. The assembly preserves the validated link tree and the moving joints' axes, anchors, and limits. Some open visual surfaces on `link_finger_right`, `link_finger_tip_right`, `link_finger_left`, `link_finger_tip_left` were omitted or replaced with solid geometry from the same Menagerie model. The Fusion rest pose uses an in-range reference for `joint_torso`, `joint_shoulder`, `joint_bicep`, `joint_elbow`, `joint_gripper`, `joint_finger_right`, `joint_finger_left`. Some link coordinate frames align with their joint axes. The world geometry and physical joint motion were verified against the source. See [provenance.json](provenance.json) for the affected links and source geometry.
+
+Fusion computes physical properties from the reconstructed solids. Use the official MJCF for the original inertials, contact geometry, materials, actuators, sensors, and simulation tuning.
+
+Verified by reopening the archive in Autodesk Fusion 2707.1.23, exporting with the ACDC4Robot v1.2.0 development candidate, and comparing the resulting model with Menagerie in MuJoCo 3.12.0. The result has 12 links and 9 moving joints. The comparison used 12 configurations and a 200-step MuJoCo smoke test.
