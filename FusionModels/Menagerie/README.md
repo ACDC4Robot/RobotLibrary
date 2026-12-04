@@ -11,3 +11,4 @@ Simplified Autodesk Fusion assemblies derived from [MuJoCo Menagerie](https://gi
 | [Low-Cost Robot Arm](low_cost_robot_arm/low_cost_robot_arm) | [Fusion archive](low_cost_robot_arm/low_cost_robot_arm/low_cost_robot_arm_simplified.f3d) | Apache-2.0 |
 | [Realsense D435i](realsense_d435i/d435i) | [Fusion archive](realsense_d435i/d435i/d435i_simplified.f3d) | Apache-2.0 |
 | [Sharpa Wave](sharpa_wave/left_hand) | [Fusion archive](sharpa_wave/left_hand/left_hand_simplified.f3d) | Apache-2.0 |
+| [Unitree Z1](unitree_z1/z1) | [Fusion archive](unitree_z1/z1/z1_simplified.f3d) | BSD-3-Clause |

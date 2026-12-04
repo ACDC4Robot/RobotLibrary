@@ -1,0 +1,65 @@
+{
+  "model": "Unitree Z1",
+  "source_model": "unitree_z1/z1",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "z1_simplified.f3d",
+  "archive_sha256": "6f10a92c927cccd5bf8ab1f221e43ee7f2a59b62c8cd3ce6b170eabaad3a993e",
+  "license": "BSD-3-Clause",
+  "links": 7,
+  "moving_joints": 6,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 0,
+  "reduced_meshes": 6,
+  "geometry_fallbacks": [],
+  "mesh_reconstructions": [
+    {
+      "link": "link03",
+      "file": "meshes/reference-pose/link03_1.stl",
+      "source_geoms": [
+        {
+          "id": 7,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "z1_Link03",
+          "used_compiled_collision_hull": false,
+          "source_faces": 33579
+        }
+      ],
+      "small_hole_faces_added": 1,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.001305479235974603,
+        "max_bounds_error_m": 0.0017158672457252,
+        "tolerance_m": 0.003152242911887842,
+        "relative_solid_volume_error": 0.0005877236014858409
+      },
+      "reduction_aggressiveness": 7,
+      "facets_before_reduction": 33580,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.001305479235974603,
+        "max_bounds_error_m": 0.0017158672457252,
+        "tolerance_m": 0.003152242911887842,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0006483141304026134,
+      "bounds_m": [
+        [
+          -0.03270410046937392,
+          -0.039769637811803,
+          -0.03323289484361441
+        ],
+        [
+          0.25226587599534706,
+          0.022500643219463764,
+          0.09157548476500492
+        ]
+      ]
+    }
+  ],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {},
+  "test_poses": 9,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 4.000000000115023e-06
+}
