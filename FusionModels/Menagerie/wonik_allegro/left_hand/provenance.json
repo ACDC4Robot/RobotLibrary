@@ -1,0 +1,38 @@
+{
+  "model": "Allegro Hand V3",
+  "source_model": "wonik_allegro/left_hand",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "left_hand_simplified.f3d",
+  "archive_sha256": "6e6f87fd98d43f358392466cba08af385facf1f240184e357c7fced36668e161",
+  "license": "BSD-2-Clause",
+  "links": 21,
+  "moving_joints": 16,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 0,
+  "reduced_meshes": 0,
+  "geometry_fallbacks": [],
+  "mesh_reconstructions": [],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {
+    "thj0": 0.8294999999999999
+  },
+  "test_poses": 19,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 0.0008060000000000844,
+  "rotated_body_frames": [
+    "rf_proximal",
+    "rf_medial",
+    "rf_distal",
+    "mf_proximal",
+    "mf_medial",
+    "mf_distal",
+    "ff_proximal",
+    "ff_medial",
+    "ff_distal",
+    "th_base",
+    "th_proximal",
+    "th_medial",
+    "th_distal"
+  ]
+}

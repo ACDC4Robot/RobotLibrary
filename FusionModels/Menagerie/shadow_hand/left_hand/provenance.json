@@ -1,0 +1,519 @@
+{
+  "model": "Shadow Hand E3M5",
+  "source_model": "shadow_hand/left_hand",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "left_hand_simplified.f3d",
+  "archive_sha256": "a233ba98dbad43db64b61875210ff78567b5ba4000dd3cbfedb8568ff1b84aec",
+  "license": "Apache-2.0",
+  "links": 25,
+  "moving_joints": 24,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 0,
+  "reduced_meshes": 0,
+  "geometry_fallbacks": [
+    {
+      "link": "lh_forearm",
+      "mode": "subset_of_original_visual_geoms",
+      "omitted_visible_geoms": [
+        {
+          "id": 0,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "forearm_0",
+          "used_compiled_collision_hull": false,
+          "source_faces": 386,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ]
+    },
+    {
+      "link": "lh_palm",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 10,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "palm",
+          "used_compiled_collision_hull": false,
+          "source_faces": 11653,
+          "reason": "visual triangles do not form a closed positive-volume solid after bounded seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "lh_thbase",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "lh_thhub",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [],
+      "omitted_collision_geoms": []
+    }
+  ],
+  "mesh_reconstructions": [
+    {
+      "link": "lh_forearm",
+      "file": "meshes/lh_forearm_1.stl",
+      "source_geoms": [
+        {
+          "id": 1,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "forearm_1",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5928
+        }
+      ],
+      "small_hole_faces_added": 16,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 8.048396499824191e-05,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0028610782900335297,
+        "relative_solid_volume_error": null
+      },
+      "faces": 5944,
+      "volume_m3": 0.00244180618560501,
+      "bounds_m": [
+        [
+          -0.06750000163376879,
+          -0.06750000368083142,
+          0.014999996449226557
+        ],
+        [
+          0.06750000098112595,
+          0.06750000131102767,
+          0.2280907934424057
+        ]
+      ]
+    },
+    {
+      "link": "lh_wrist",
+      "file": "meshes/joint-local-frames/lh_wrist_1.stl",
+      "source_geoms": [
+        {
+          "id": 4,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "wrist",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1842
+        }
+      ],
+      "small_hole_faces_added": 4,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00011873304669883207,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0009378221999510123,
+        "relative_solid_volume_error": null
+      },
+      "faces": 1846,
+      "volume_m3": 2.9105829064069943e-05,
+      "bounds_m": [
+        [
+          -0.03589960187673569,
+          -0.013400500640273094,
+          -0.015399600379168987
+        ],
+        [
+          0.030702898278832436,
+          0.04499959945678711,
+          0.015400400385260582
+        ]
+      ]
+    },
+    {
+      "link": "lh_ffproximal",
+      "file": "meshes/joint-local-frames/lh_ffproximal_1.stl",
+      "source_geoms": [
+        {
+          "id": 21,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_proximal",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1092
+        }
+      ],
+      "small_hole_faces_added": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00012081120977003376,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0006569984011611673,
+        "relative_solid_volume_error": null
+      },
+      "faces": 1094,
+      "volume_m3": 1.1513419262132812e-05,
+      "bounds_m": [
+        [
+          -0.010000890120863914,
+          -0.008000309579074383,
+          -0.009999990463256836
+        ],
+        [
+          0.007999110035598278,
+          0.05193568021059036,
+          0.010003660805523396
+        ]
+      ]
+    },
+    {
+      "link": "lh_ffdistal",
+      "file": "meshes/joint-local-frames/lh_ffdistal_1.stl",
+      "source_geoms": [
+        {
+          "id": 25,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_distal_pst",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5372
+        }
+      ],
+      "weld_grid_m": 1e-08,
+      "small_hole_faces_added": 2,
+      "boundary_loops_closed": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0002013166442965614,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0003529895299361403,
+        "relative_solid_volume_error": null
+      },
+      "faces": 5374,
+      "volume_m3": 3.9719789151445226e-06,
+      "bounds_m": [
+        [
+          -0.0073382239788770676,
+          0.004690658766776323,
+          -0.008597324602305889
+        ],
+        [
+          0.00699999975040555,
+          0.03201692923903465,
+          0.008540538139641285
+        ]
+      ]
+    },
+    {
+      "link": "lh_mfproximal",
+      "file": "meshes/joint-local-frames/lh_mfproximal_1.stl",
+      "source_geoms": [
+        {
+          "id": 29,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_proximal",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1092
+        }
+      ],
+      "small_hole_faces_added": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00012081120977003376,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0006569984011611673,
+        "relative_solid_volume_error": null
+      },
+      "faces": 1094,
+      "volume_m3": 1.1513419262132812e-05,
+      "bounds_m": [
+        [
+          -0.010000890120863914,
+          -0.008000309579074383,
+          -0.009999990463256836
+        ],
+        [
+          0.007999110035598278,
+          0.05193568021059036,
+          0.010003660805523396
+        ]
+      ]
+    },
+    {
+      "link": "lh_mfdistal",
+      "file": "meshes/joint-local-frames/lh_mfdistal_1.stl",
+      "source_geoms": [
+        {
+          "id": 33,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_distal_pst",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5372
+        }
+      ],
+      "weld_grid_m": 1e-08,
+      "small_hole_faces_added": 2,
+      "boundary_loops_closed": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0002013166442965614,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.00035298952993614033,
+        "relative_solid_volume_error": null
+      },
+      "faces": 5374,
+      "volume_m3": 3.9719789151445226e-06,
+      "bounds_m": [
+        [
+          -0.0073382239788770676,
+          0.004690658766776323,
+          -0.008597324602305889
+        ],
+        [
+          0.00699999975040555,
+          0.03201692923903465,
+          0.008540538139641285
+        ]
+      ]
+    },
+    {
+      "link": "lh_rfproximal",
+      "file": "meshes/joint-local-frames/lh_rfproximal_1.stl",
+      "source_geoms": [
+        {
+          "id": 37,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_proximal",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1092
+        }
+      ],
+      "small_hole_faces_added": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00012081120977003376,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0006569984011611673,
+        "relative_solid_volume_error": null
+      },
+      "faces": 1094,
+      "volume_m3": 1.1513419262132812e-05,
+      "bounds_m": [
+        [
+          -0.010000890120863914,
+          -0.008000309579074383,
+          -0.009999990463256836
+        ],
+        [
+          0.007999110035598278,
+          0.05193568021059036,
+          0.010003660805523396
+        ]
+      ]
+    },
+    {
+      "link": "lh_rfdistal",
+      "file": "meshes/joint-local-frames/lh_rfdistal_1.stl",
+      "source_geoms": [
+        {
+          "id": 41,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_distal_pst",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5372
+        }
+      ],
+      "weld_grid_m": 1e-08,
+      "small_hole_faces_added": 2,
+      "boundary_loops_closed": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0002013166442965614,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.00035298952993614033,
+        "relative_solid_volume_error": null
+      },
+      "faces": 5374,
+      "volume_m3": 3.971978915144523e-06,
+      "bounds_m": [
+        [
+          -0.0073382239788770676,
+          0.004690658766776323,
+          -0.008597324602305889
+        ],
+        [
+          0.00699999975040555,
+          0.03201692923903465,
+          0.008540538139641285
+        ]
+      ]
+    },
+    {
+      "link": "lh_lfmetacarpal",
+      "file": "meshes/joint-local-frames/lh_lfmetacarpal_1.stl",
+      "source_geoms": [
+        {
+          "id": 43,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "lf_metacarpal",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1485
+        }
+      ],
+      "small_hole_faces_added": 3,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00016335892696868357,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0008116470724203299,
+        "relative_solid_volume_error": null
+      },
+      "faces": 1488,
+      "volume_m3": 1.997853407726113e-05,
+      "bounds_m": [
+        [
+          -0.01105594914406538,
+          -0.01149699091911316,
+          -0.061297137290239334
+        ],
+        [
+          0.04557402431964874,
+          0.011003009974956512,
+          0.0007285024621523917
+        ]
+      ]
+    },
+    {
+      "link": "lh_lfproximal",
+      "file": "meshes/joint-local-frames/lh_lfproximal_1.stl",
+      "source_geoms": [
+        {
+          "id": 47,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_proximal",
+          "used_compiled_collision_hull": false,
+          "source_faces": 1092
+        }
+      ],
+      "small_hole_faces_added": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00012081120977003376,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0006569984011611673,
+        "relative_solid_volume_error": null
+      },
+      "faces": 1094,
+      "volume_m3": 1.1513419262132807e-05,
+      "bounds_m": [
+        [
+          -0.010000890120863914,
+          -0.008000309579074383,
+          -0.009999990463256836
+        ],
+        [
+          0.007999110035598278,
+          0.05193568021059036,
+          0.010003660805523396
+        ]
+      ]
+    },
+    {
+      "link": "lh_lfdistal",
+      "file": "meshes/joint-local-frames/lh_lfdistal_1.stl",
+      "source_geoms": [
+        {
+          "id": 51,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "f_distal_pst",
+          "used_compiled_collision_hull": false,
+          "source_faces": 5372
+        }
+      ],
+      "weld_grid_m": 1e-08,
+      "small_hole_faces_added": 2,
+      "boundary_loops_closed": 2,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0002013166442965614,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0003529895299361403,
+        "relative_solid_volume_error": null
+      },
+      "faces": 5374,
+      "volume_m3": 3.9719789151445226e-06,
+      "bounds_m": [
+        [
+          -0.0073382239788770676,
+          0.004690658766776323,
+          -0.008597324602305889
+        ],
+        [
+          0.00699999975040555,
+          0.03201692923903465,
+          0.008540538139641285
+        ]
+      ]
+    },
+    {
+      "link": "lh_thdistal",
+      "file": "meshes/joint-local-frames/lh_thdistal_1.stl",
+      "source_geoms": [
+        {
+          "id": 60,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "th_distal_pst",
+          "used_compiled_collision_hull": false,
+          "source_faces": 4752
+        }
+      ],
+      "small_hole_faces_added": 4,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.00020755146695627233,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0004204633653683201,
+        "relative_solid_volume_error": null
+      },
+      "faces": 4756,
+      "volume_m3": 6.259039772926369e-06,
+      "bounds_m": [
+        [
+          -0.00882837176322937,
+          0.0033415579237043858,
+          -0.010583600029349327
+        ],
+        [
+          0.008999999612569809,
+          0.03499610722064972,
+          0.010583190247416496
+        ]
+      ]
+    }
+  ],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {},
+  "test_poses": 27,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 3.999999999892978e-06,
+  "rotated_body_frames": [
+    "lh_wrist",
+    "lh_palm",
+    "lh_ffknuckle",
+    "lh_ffproximal",
+    "lh_ffmiddle",
+    "lh_ffdistal",
+    "lh_mfknuckle",
+    "lh_mfproximal",
+    "lh_mfmiddle",
+    "lh_mfdistal",
+    "lh_rfknuckle",
+    "lh_rfproximal",
+    "lh_rfmiddle",
+    "lh_rfdistal",
+    "lh_lfmetacarpal",
+    "lh_lfknuckle",
+    "lh_lfproximal",
+    "lh_lfmiddle",
+    "lh_lfdistal",
+    "lh_thproximal",
+    "lh_thhub",
+    "lh_thmiddle",
+    "lh_thdistal"
+  ]
+}
