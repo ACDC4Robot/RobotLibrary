@@ -1,0 +1,148 @@
+{
+  "model": "KUKA LBR iiwa 14",
+  "source_model": "kuka_iiwa_14/iiwa14",
+  "source_revision": "526cc497b73413ecd990200b926be9357c6e6b26",
+  "archive": "iiwa14_simplified.f3d",
+  "archive_sha256": "61a3790932883bdb88de25032a12b51df68ec47d84d71a3828cc8094bee258b7",
+  "license": "BSD-3-Clause",
+  "links": 8,
+  "moving_joints": 7,
+  "fusion_version": "2707.1.23",
+  "omitted_empty_fixed_frames": 0,
+  "reduced_meshes": 2,
+  "geometry_fallbacks": [
+    {
+      "link": "link2",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 11,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_2_orange",
+          "source_faces": 3711,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        },
+        {
+          "id": 12,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_2_grey",
+          "source_faces": 7375,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "link3",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 22,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_3",
+          "source_faces": 8769,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        },
+        {
+          "id": 23,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "band",
+          "source_faces": 636,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        },
+        {
+          "id": 24,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "kuka",
+          "source_faces": 194,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "link4",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 34,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_4_orange",
+          "source_faces": 3259,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        },
+        {
+          "id": 35,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_4_grey",
+          "source_faces": 7221,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "link5",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 42,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_5",
+          "source_faces": 4230,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        },
+        {
+          "id": 43,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "band",
+          "source_faces": 636,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        },
+        {
+          "id": 44,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "kuka",
+          "source_faces": 194,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    },
+    {
+      "link": "link6",
+      "mode": "original_collision_geometry",
+      "omitted_visible_geoms": [
+        {
+          "id": 54,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_6_orange",
+          "source_faces": 2425,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        },
+        {
+          "id": 55,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "link_6_grey",
+          "source_faces": 5421,
+          "reason": "visual triangles do not form a closed positive-volume solid after minor seam repair"
+        }
+      ],
+      "omitted_collision_geoms": []
+    }
+  ],
+  "reversed_joint_coordinates": [],
+  "shifted_source_joint_zeros": {}
+}
