@@ -143,6 +143,11 @@
       "omitted_collision_geoms": []
     }
   ],
+  "mesh_reconstructions": [],
   "reversed_joint_coordinates": [],
-  "shifted_source_joint_zeros": {}
+  "shifted_source_joint_zeros": {},
+  "test_poses": 10,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 4.999999999810711e-06
 }

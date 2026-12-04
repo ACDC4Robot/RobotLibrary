@@ -6,4 +6,4 @@ The Fusion archive uses faceted solids reconstructed from the model geometry. Th
 
 Fusion computes physical properties from the reconstructed solids. Use the official MJCF for the original inertials, contact geometry, materials, actuators, sensors, and simulation tuning.
 
-Verified by reopening the archive in Autodesk Fusion 2707.1.23, exporting with the ACDC4Robot v1.2.0 development candidate, and comparing the resulting model with Menagerie in MuJoCo 3.12.0. The result has 8 links and 7 moving joints.
+Verified by reopening the archive in Autodesk Fusion 2707.1.23, exporting with the ACDC4Robot v1.2.0 development candidate, and comparing the resulting model with Menagerie in MuJoCo 3.12.0. The result has 8 links and 7 moving joints. The comparison used 10 configurations and a 200-step MuJoCo smoke test.

@@ -44,6 +44,170 @@
       "omitted_collision_geoms": []
     }
   ],
+  "mesh_reconstructions": [
+    {
+      "link": "base_link",
+      "file": "meshes/base_link_1.stl",
+      "source_geoms": [
+        {
+          "id": 1,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "base_link",
+          "used_compiled_collision_hull": true,
+          "source_faces": 633,
+          "geometry_role": "original_collision_geom"
+        }
+      ],
+      "small_hole_faces_added": 1,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 2.235872211675844e-06,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0021502874789541106,
+        "relative_solid_volume_error": null
+      },
+      "faces": 634,
+      "volume_m3": 0.0011802658053029903,
+      "bounds_m": [
+        [
+          -0.04605232354036207,
+          -0.04600000165363999,
+          -3.569143494641658e-09
+        ],
+        [
+          0.046439705988942995,
+          0.046156734911583494,
+          0.17084999731076989
+        ]
+      ]
+    },
+    {
+      "link": "spherical_wrist_1_link",
+      "file": "meshes/spherical_wrist_1_link_1.stl",
+      "source_geoms": [
+        {
+          "id": 10,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "spherical_wrist_1_link",
+          "used_compiled_collision_hull": false,
+          "source_faces": 10928
+        }
+      ],
+      "weld_grid_m": 1e-08,
+      "small_hole_faces_added": 2,
+      "boundary_loops_closed": 1,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0006766551615469937,
+        "max_bounds_error_m": 0.0001263338512523457,
+        "tolerance_m": 0.0017842429547018483,
+        "relative_solid_volume_error": 0.004681483026020557
+      },
+      "facets_before_reduction": 10930,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.0006766551615469937,
+        "max_bounds_error_m": 0.0001263338512523457,
+        "tolerance_m": 0.0017842429547018483,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.000247967075343206,
+      "bounds_m": [
+        [
+          -0.035124718870277724,
+          -0.053048209292506164,
+          -0.1409504516743373
+        ],
+        [
+          0.035000000074119235,
+          0.035000001809232434,
+          -0.0024999959206429175
+        ]
+      ]
+    },
+    {
+      "link": "spherical_wrist_2_link",
+      "file": "meshes/spherical_wrist_2_link_1.stl",
+      "source_geoms": [
+        {
+          "id": 12,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "spherical_wrist_2_link",
+          "used_compiled_collision_hull": false,
+          "source_faces": 10335
+        }
+      ],
+      "small_hole_faces_added": 3,
+      "reduction_validation": {
+        "max_sampled_two_way_surface_error_m": 0.000650030424229625,
+        "max_bounds_error_m": 5.6728132156513844e-05,
+        "tolerance_m": 0.0019033220886224438,
+        "relative_solid_volume_error": 0.0064086793572661616
+      },
+      "facets_before_reduction": 10338,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 0.000650030424229625,
+        "max_bounds_error_m": 5.6728132156513844e-05,
+        "tolerance_m": 0.0019033220886224438,
+        "relative_solid_volume_error": null
+      },
+      "faces": 6000,
+      "volume_m3": 0.0002473977352851163,
+      "bounds_m": [
+        [
+          -0.03500951006340343,
+          -0.11845673111452572,
+          -0.05329565158293341
+        ],
+        [
+          0.035009511250855316,
+          0.035076890102561695,
+          0.034824948345841086
+        ]
+      ]
+    },
+    {
+      "link": "bracelet_link",
+      "file": "meshes/bracelet_link_1.stl",
+      "source_geoms": [
+        {
+          "id": 15,
+          "name": null,
+          "geometry_type": "mesh",
+          "mesh_asset": "bracelet_with_vision_link",
+          "used_compiled_collision_hull": true,
+          "source_faces": 2077,
+          "geometry_role": "original_collision_geom"
+        }
+      ],
+      "small_hole_faces_added": 1,
+      "repair_validation": {
+        "max_sampled_two_way_surface_error_m": 3.919499343446698e-05,
+        "max_bounds_error_m": 0.0,
+        "tolerance_m": 0.0015715601452755542,
+        "relative_solid_volume_error": null
+      },
+      "faces": 2078,
+      "volume_m3": 0.00040747523858469104,
+      "bounds_m": [
+        [
+          -0.0454999999440035,
+          -0.07467088163733,
+          -0.06442500037946636
+        ],
+        [
+          0.04549999987960082,
+          0.03750000083157693,
+          -0.002499996863633667
+        ]
+      ]
+    }
+  ],
   "reversed_joint_coordinates": [],
-  "shifted_source_joint_zeros": {}
+  "shifted_source_joint_zeros": {},
+  "test_poses": 10,
+  "mujoco_steps": 200,
+  "acdc4robot_source_sha256": "53850d1edd2217d1b1fc6dc7f46ae9fbfb8bc69013468eafd7aaa44390d4afc6",
+  "maximum_verified_limit_errors": 0.0008700000000003705
 }
